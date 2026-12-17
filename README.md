@@ -1,6 +1,7 @@
 # All-the-main-events-of-the-Great-Patriotic-War
 
 # Engslih
+
 This is my first project in HTML & CSS. My first website, so to speak. It was written in 2024. Back then, I became interested in the topic of the Great Patriotic War and decided to make a website with the main events. I remember that one of the reasons was to help a friend who was soon going to study all of this. At school, we had a test on this material, and it was quite challenging. 
 
 There were two versions in total. 
@@ -14,6 +15,7 @@ The website itself is pretty simple - I didn’t want to invest a lot of time an
 And it was a waste to do it, to be honest :)
 
 # Русский
+
 Это мой первый проект на HTML & CSS. Мой первый сайт, так сказать. Был написан в 2024 году. Тогда я увлёкся темой Великой Отечественной войны и решил сделать сайт с основными событиями. Помню, что одной из причин было помочь другу, который в скором времени должен был всё это изучать. В школе была контрольная по этому материалу, и она была достаточно тяжёлой. 
 
 Всего было 2 версии. 
